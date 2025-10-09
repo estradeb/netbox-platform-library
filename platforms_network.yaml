@@ -1,0 +1,101 @@
+---
+-
+  name: Système de commutateur réseau
+  slug: systeme-commutateur
+  parent: 
+  config_template: 
+  description: 
+
+-
+  name: OS10
+  slug: os10
+  manufacturer: Dell 
+  description: Pour commutateurs de coeur de réseau - Dell PowerSwitch série S et Z modernes "ON" (Open Networking) - OS basé sur Linux
+  parent: Système de commutateur réseau
+  config_template:
+  comments: 
+  tags: 
+  cf_EOL:
+  cf_LTS:
+-
+  name: DNOS9
+  slug: dnos9
+  manufacturer: Dell 
+  description: Pour commutateurs de coeur de réseau -  Dell PowerSwitch série S et Z (plus anciennes)
+  parent: Système de commutateur réseau
+  config_template:
+  comments: 
+  tags: 
+  cf_EOL:
+  cf_LTS:
+-
+  name: DNOS6
+  slug: dnos6
+  manufacturer: Dell 
+  description: Pour commutateurs d'accès et de campus - PowerSwitch série N (campus)
+  parent: Système de commutateur réseau
+  config_template:
+  comments: 
+  tags: 
+  cf_EOL:
+  cf_LTS:
+
+# A vérifier ou supprimer
+# -
+#   name: SONiC Distribution
+#   slug: SONiC Distribution
+#   manufacturer: Enterprise 
+#   Version: Diverses versions
+#   description: Pour commutateurs de distribution - Dell Open Networking (Série S et Z) - Software for Open Networking in the Cloud (SONiC)
+#   parent: Système de commutateur réseau
+#   config_template:
+#   comments: 
+#   tags: 
+#   cf_EOL:
+#   cf_LTS:
+# -
+#   name: ProVision
+#   slug: ProVision
+#   manufacturer: HPE 
+#   Version: ProVision (ex: K.16.x)
+#   description: Pour commutateurs d'accès - Switches Aruba/HPE plus anciens (ProVision pour les gammes 2xxx, 3xxx, 54xx) ; Comware pour les gammes 51xx, 75xx)
+#   parent: Système de commutateur réseau
+#   config_template:
+#   comments: 
+#   tags: 
+#   cf_EOL:
+#   cf_LTS:
+-
+  name: IOS 15
+  slug: ios-15
+  manufacturer: Cisco 
+  description: Switches Catalyst anciens et intermédiaires
+  parent: Système de commutateur réseau
+  config_template:
+  comments: 
+  tags: 
+  cf_EOL:
+  cf_LTS:
+-
+  name: IOS-XE 17
+  slug: ios-xe-17
+  manufacturer: Cisco 
+  description: Switches Catalyst modernes (9000 series) OS basé sur Linux
+  parent: Système de commutateur réseau
+  config_template:
+  comments: 
+  tags: 
+  cf_EOL:
+  cf_LTS:
+-
+  name: NX-OS 10
+  slug: nx-os-10
+  manufacturer: Cisco 
+  description: Pour commutateurs de coeur de réseau ; Cisco Nexus
+  parent: Système de commutateur réseau
+  config_template:
+  comments: 
+  tags: 
+  cf_EOL:
+  cf_LTS:
+
