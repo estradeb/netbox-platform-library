@@ -1,0 +1,34 @@
+---
+-
+    name: elts
+    object_types: dcim.platform
+    label: 
+    type: date
+    required: false
+    unique: false
+    description: Extended support date
+    search_weight: 1000
+    weight: 100
+    filter_logic: loose
+-
+    name: eol
+    object_types: dcim.platform
+    label: 
+    type: date
+    required: false
+    unique: false
+    description: End of life support date
+    search_weight: 1000
+    weight: 100
+    filter_logic: loose
+-
+    name: lts
+    object_types: dcim.platform
+    label: 
+    type: date
+    required: false
+    unique: false
+    description: Long time support date
+    search_weight: 1000
+    weight: 100
+    filter_logic: loose
